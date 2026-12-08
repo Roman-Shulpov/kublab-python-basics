@@ -1,0 +1,12 @@
+name: Check Python course
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m compileall -q .
+      - run: python -c "from pathlib import Path; tasks=list(Path('.').glob('module-*/lesson-*')); assert len(tasks)==55; assert all(all((p/f).is_file() for f in ('README.md','main.py','Example.py','TaskTests.py')) for p in tasks)"

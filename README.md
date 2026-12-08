@@ -1,65 +1,19 @@
-# KubLab · Python с нуля
+# Python с нуля · KubLab
 
-## Начало работы
+Клонируй репозиторий один раз через Clone Repository в PyCharm. Выбери Python 3 в настройках интерпретатора проекта. Открывай модуль и папку урока по программе на сайте. Сохрани свои решения отдельно перед обновлением структуры.
 
-Установи Python 3, Git и PyCharm. Выбери Clone Repository, вставь адрес репозитория и открой ветку `refactor/courses-v4`. В панели Project открой папку текущего урока. Не клонируй проект заново для каждого задания.
+- README.md — условие.
+- Example.py — учебный пример.
+- main.py — решение.
+- TaskTests.py — локальные тесты и серверная проверка.
 
-`README.md` — условие. `Example.py` — пример. `main.py` — твоё решение. `TaskTests.py` — проверка и получение кода зачёта. Номера папок постоянные; следуй программе на сайте.
-
-1. [Что такое Python и зачем он нужен](lesson-01/README.md)
-2. [Настройка рабочего окружения](lesson-02/README.md)
-3. [Первая программа. Hello World](lesson-03/README.md)
-4. [Синтаксис Python и комментарии](lesson-04/README.md)
-5. [Проект: табличка игрового магазина](lesson-48/README.md)
-6. [Переменные](lesson-05/README.md)
-7. [Основные типы данных](lesson-06/README.md)
-8. [Арифметические операции](lesson-07/README.md)
-9. [Преобразование типов данных](lesson-21/README.md)
-10. [Ввод данных. Функция input()](lesson-09/README.md)
-11. [Проект: калькулятор заказа](lesson-49/README.md)
-12. [Объединение и форматирование строк](lesson-08/README.md)
-13. [Индексы и срезы](lesson-22/README.md)
-14. [Методы строк](lesson-23/README.md)
-15. [Проект: карточка товара](lesson-50/README.md)
-16. [Операторы сравнения](lesson-10/README.md)
-17. [Логические операторы and, or, not](lesson-11/README.md)
-18. [Условные операторы if и else](lesson-47/README.md)
-19. [Множественные условия. elif](lesson-12/README.md)
-20. [Меню через elif](lesson-13/README.md)
-21. [Вложенные условия](lesson-24/README.md)
-22. [Проект: калькулятор игрового пропуска](lesson-51/README.md)
-23. [Цикл while](lesson-14/README.md)
-24. [Цикл for и функция range()](lesson-16/README.md)
-25. [Счётчики и накопление значений](lesson-15/README.md)
-26. [Операторы break и continue](lesson-17/README.md)
-27. [Вложенные циклы](lesson-25/README.md)
-28. [Проект: дневная выручка](lesson-52/README.md)
-29. [Списки (list)](lesson-18/README.md)
-30. [Добавление и удаление элементов списка](lesson-26/README.md)
-31. [Перебор и обработка списков](lesson-27/README.md)
-32. [Кортежи (tuple)](lesson-28/README.md)
-33. [Словари (dict)](lesson-29/README.md)
-34. [Множества (set)](lesson-30/README.md)
-35. [Проект: склад игрового инвентаря](lesson-53/README.md)
-36. [Функции: объявление, вызов и результат](lesson-19/README.md)
-37. [Параметры и аргументы](lesson-31/README.md)
-38. [Возвращаемое значение. return](lesson-32/README.md)
-39. [Область видимости переменных](lesson-33/README.md)
-40. [Аргументы по умолчанию](lesson-34/README.md)
-41. [Проект «Чек кофейни»](lesson-20/README.md)
-42. [Модули и import](lesson-35/README.md)
-43. [Ошибки и исключения. try и except](lesson-36/README.md)
-44. [Чтение файлов](lesson-37/README.md)
-45. [Запись в файлы](lesson-38/README.md)
-46. [Работа с JSON](lesson-39/README.md)
-47. [Установка библиотек. pip и venv](lesson-40/README.md)
-48. [Проект: архив заявок](lesson-54/README.md)
-49. [Классы и объекты](lesson-41/README.md)
-50. [Атрибуты и методы](lesson-42/README.md)
-51. [Конструктор __init__ и self](lesson-43/README.md)
-52. [Инкапсуляция и наследование](lesson-44/README.md)
-53. [Полиморфизм](lesson-45/README.md)
-54. [Проект: доставка заказов](lesson-55/README.md)
-55. [Итоговый проект: мини-CRM заказов](lesson-46/README.md)
-
-> Эта ветка соответствует будущему релизу V4; до публикации сервер использует задания V3.
+1. [Знакомство с Python](module-01/README.md)
+2. [Переменные и типы данных](module-02/README.md)
+3. [Работа со строками](module-03/README.md)
+4. [Условные операторы](module-04/README.md)
+5. [Циклы](module-05/README.md)
+6. [Коллекции данных](module-06/README.md)
+7. [Функции](module-07/README.md)
+8. [Файлы, модули и ошибки](module-08/README.md)
+9. [ООП](module-09/README.md)
+10. [Итоговый проект](module-10/README.md)
