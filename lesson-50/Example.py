@@ -1,2 +1,2 @@
-sku = '  bmx042 '
+sku = '  rpg042 '
 print(sku.strip().upper()[:3])

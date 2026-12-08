@@ -1,18 +1,22 @@
 # KubLab · Python с нуля
 
-Установи Python 3 с https://www.python.org/downloads/. Открой `Example.py` в IDLE или PyCharm, разберись с примером, затем напиши решение в `main.py`. Запусти `TaskTests.py` из той же папки и введи код зачёта на сайте. Порядок обучения указан ниже; номера папок постоянные, чтобы не ломать ранее выданные коды и задания.
+## Начало работы
+
+Установи Python 3, Git и PyCharm. Выбери Clone Repository, вставь адрес репозитория и открой ветку `refactor/courses-v4`. В панели Project открой папку текущего урока. Не клонируй проект заново для каждого задания.
+
+`README.md` — условие. `Example.py` — пример. `main.py` — твоё решение. `TaskTests.py` — проверка и получение кода зачёта. Номера папок постоянные; следуй программе на сайте.
 
 1. [Что такое Python и зачем он нужен](lesson-01/README.md)
 2. [Настройка рабочего окружения](lesson-02/README.md)
 3. [Первая программа. Hello World](lesson-03/README.md)
 4. [Синтаксис Python и комментарии](lesson-04/README.md)
-5. [Проект: табличка BMX BARNAUL](lesson-48/README.md)
+5. [Проект: табличка игрового магазина](lesson-48/README.md)
 6. [Переменные](lesson-05/README.md)
 7. [Основные типы данных](lesson-06/README.md)
 8. [Арифметические операции](lesson-07/README.md)
 9. [Преобразование типов данных](lesson-21/README.md)
 10. [Ввод данных. Функция input()](lesson-09/README.md)
-11. [Проект: калькулятор ZAMKAD](lesson-49/README.md)
+11. [Проект: калькулятор заказа](lesson-49/README.md)
 12. [Объединение и форматирование строк](lesson-08/README.md)
 13. [Индексы и срезы](lesson-22/README.md)
 14. [Методы строк](lesson-23/README.md)
@@ -23,7 +27,7 @@
 19. [Множественные условия. elif](lesson-12/README.md)
 20. [Меню через elif](lesson-13/README.md)
 21. [Вложенные условия](lesson-24/README.md)
-22. [Проект: учебный страховой калькулятор](lesson-51/README.md)
+22. [Проект: калькулятор игрового пропуска](lesson-51/README.md)
 23. [Цикл while](lesson-14/README.md)
 24. [Цикл for и функция range()](lesson-16/README.md)
 25. [Счётчики и накопление значений](lesson-15/README.md)
@@ -36,7 +40,7 @@
 32. [Кортежи (tuple)](lesson-28/README.md)
 33. [Словари (dict)](lesson-29/README.md)
 34. [Множества (set)](lesson-30/README.md)
-35. [Проект: склад BMX](lesson-53/README.md)
+35. [Проект: склад игрового инвентаря](lesson-53/README.md)
 36. [Функции: объявление, вызов и результат](lesson-19/README.md)
 37. [Параметры и аргументы](lesson-31/README.md)
 38. [Возвращаемое значение. return](lesson-32/README.md)
@@ -57,3 +61,5 @@
 53. [Полиморфизм](lesson-45/README.md)
 54. [Проект: доставка заказов](lesson-55/README.md)
 55. [Итоговый проект: мини-CRM заказов](lesson-46/README.md)
+
+> Эта ветка соответствует будущему релизу V4; до публикации сервер использует задания V3.

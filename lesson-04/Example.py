@@ -1,4 +1,4 @@
 # Выводим название магазина
-print("ZAMKAD")
+print("ARCADE")
 
 print("#новинки")

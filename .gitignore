@@ -1,3 +1,5 @@
 __pycache__/
-.idea/
+*.py[cod]
 .venv/
+.idea/
+.pytest_cache/

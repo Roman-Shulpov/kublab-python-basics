@@ -1,72 +1,87 @@
-from pathlib import Path
-from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
-import re
+"""Служебная проверка KubLab. Редактировать этот файл не нужно."""
 import os
+import re
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
 
 TASK = 26
-URL = "https://kubteam.ru/KubLab/api/python/check/" + str(TASK)
+PUBLIC_CASES = [["40","3\n40"],["0","3\n0"]]
 SOURCE = Path(__file__).resolve().with_name("main.py")
-EXAMPLE_INPUT = "40"
-EXPECTED = "3\n40"
+URL = "https://kubteam.ru/KubLab/api/python/check/" + str(TASK)
+COLOR = not os.environ.get("NO_COLOR") and (sys.stdout.isatty() or os.environ.get("PYCHARM_HOSTED") == "1")
+
+def say(message, color="0"):
+    print(("\033[" + color + "m" + message + "\033[0m") if COLOR else message, flush=True)
 
 def check():
-    print("KubLab  |  Проверка задания", flush=True)
+    say("KubLab  /  Практика Python", "1;36")
+    print("─" * 44, flush=True)
     try:
         source = SOURCE.read_bytes()
     except OSError:
-        print("Не найден main.py. Открой папку текущего задания.")
-        return
+        say("Не найден main.py в папке задания.", "31")
+        return 1
     if not source.strip():
-        print("Файл main.py пуст. Напиши решение и сохрани его.")
-        return
-    print("1/2  Проверяем открытый пример…", flush=True)
+        say("Сначала напиши решение в main.py.", "33")
+        return 1
     try:
-        with tempfile.TemporaryDirectory(prefix="kublab-") as folder:
-            result = subprocess.run(
-                [sys.executable, "-B", "-X", "utf8", str(SOURCE)],
-                input=EXAMPLE_INPUT + "\n", text=True,
-                encoding="utf-8", errors="replace",
-                capture_output=True, cwd=folder, timeout=5,
-                env={**os.environ, "PYTHONIOENCODING": "utf-8"},
-            )
-    except subprocess.TimeoutExpired:
-        print("Программа не завершилась. Проверь цикл и количество input().")
-        return
-    except OSError:
-        print("Не удалось запустить Python. Проверь интерпретатор проекта.")
-        return
-    if result.returncode:
-        print("Ошибка в программе:")
-        print(result.stderr.strip()[-2000:])
-        return
-    if result.stdout.strip() != EXPECTED.strip():
-        print("Ответ не совпал с открытым примером.")
-        print("Ввод:", EXAMPLE_INPUT or "(ввод не требуется)")
-        print("Ожидалось:", EXPECTED)
-        print("Получено:", result.stdout.strip() or "(пусто)")
-        return
-    print("2/2  Открытый пример пройден. Проверяем на сервере…", flush=True)
-    print("Дождись окончания проверки. После успеха появится код зачёта.", flush=True)
+        source.decode("utf-8")
+    except UnicodeDecodeError:
+        say("Сохрани main.py в UTF-8.", "31")
+        return 1
+    for i, (stdin, expected) in enumerate(PUBLIC_CASES, 1):
+        say(f"[{i}/{len(PUBLIC_CASES)}] Открытый тест", "36")
+        try:
+            with tempfile.TemporaryDirectory(prefix="kublab-") as directory:
+                candidate = Path(directory) / "main.py"
+                candidate.write_bytes(source)
+                result = subprocess.run([sys.executable, "-I", "-B", "-X", "utf8", str(candidate)],
+                    input=stdin + "\n", text=True, encoding="utf-8", errors="replace",
+                    capture_output=True, cwd=directory, timeout=5)
+        except subprocess.TimeoutExpired:
+            say("Программа не завершилась. Проверь циклы и ввод.", "31")
+            return 1
+        except OSError:
+            say("Не удалось запустить Python. Проверь интерпретатор.", "31")
+            return 1
+        if result.returncode:
+            say("Ошибка выполнения", "31")
+            print(result.stderr.strip()[-1600:])
+            return 1
+        if result.stdout.strip() != expected.strip():
+            say("Ответ не совпал", "31")
+            print("Ввод:", stdin or "(не требуется)")
+            print("Ожидалось:", expected or "(пусто)")
+            print("Получено:", result.stdout.strip() or "(пусто)")
+            return 1
+        say("  Пройден", "32")
+    say("Открытые тесты пройдены. Проверяем на сервере…", "36")
+    print("Дождись окончания проверки. Код появится автоматически.", flush=True)
     request = Request(URL, data=source, headers={"Content-Type": "text/plain; charset=utf-8"}, method="POST")
     try:
         with urlopen(request, timeout=90) as response:
             code = response.read().decode("utf-8").strip()
         if not re.fullmatch(r"[A-F0-9]{4}(?:-[A-F0-9]{4}){2}", code):
-            print("Сервер вернул неожиданный ответ. Попробуй позже.")
-            return
-        print("\nВсе проверки пройдены.\nКОД ЗАЧЁТА: " + code)
-        print("Вставь код на странице этого задания в KubLab.")
+            say("Сервер вернул неожиданный ответ. Код не выдан.", "31")
+            return 1
+        say("100%  Все проверки пройдены", "1;32")
+        print("─" * 44)
+        say("КОД ЗАЧЁТА: " + code, "1;32")
+        print("Вставь код в поле зачёта этого урока.")
+        return 0
     except HTTPError as error:
         if error.code in (429, 503):
-            print("Проверка сейчас занята. Повтори запуск немного позже.")
+            say("Сервис занят. Повтори проверку позже.", "33")
         else:
-            print("Зачёт пока не получен: " + error.read().decode("utf-8", errors="replace")[:2000])
+            say("Зачёт пока не получен.", "31")
+            print(error.read().decode("utf-8", errors="replace")[:1500])
     except (URLError, TimeoutError):
-        print("Нет связи с KubLab. Проверь интернет и повтори запуск.")
+        say("Нет связи с KubLab. Проверь интернет и запусти проверку ещё раз.", "33")
+    return 1
 
 if __name__ == "__main__":
-    check()
+    sys.exit(check())
