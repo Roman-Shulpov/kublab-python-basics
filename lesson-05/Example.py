@@ -1,3 +1,4 @@
-price = 80
-price = 90
+price = 120
+print(price)
+price = 150
 print(price)

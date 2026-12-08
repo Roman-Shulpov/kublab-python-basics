@@ -1,4 +1,8 @@
-count = 2
+count = 3
 weight = 1.5
-label = "02"
-print(label)
+order = "007"
+ready = True
+print(count)
+print(weight)
+print(order)
+print(ready)

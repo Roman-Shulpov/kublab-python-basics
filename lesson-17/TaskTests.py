@@ -15,7 +15,7 @@ def check():
             code = response.read().decode("utf-8").strip()
         print("Все проверки пройдены. Код зачёта")
         print(code)
-        print("Вставь код в урок 17 на KubLab.")
+        print("Вставь код в урок с папкой lesson-17 на KubLab.")
     except HTTPError as error:
         print(error.read().decode("utf-8"))
     except (URLError, TimeoutError):

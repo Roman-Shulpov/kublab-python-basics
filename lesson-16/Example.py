@@ -1,2 +1,2 @@
-for i in range(1, 4):
+for i in range(2, 8, 2):
     print(i)

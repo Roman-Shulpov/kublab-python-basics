@@ -1,5 +1,7 @@
-prices = [120, 180, 200]
-total = 0
-for i in range(0, 3):
-    total = total + prices[i]
-print(total)
+def receipt(total):
+    if total >= 300:
+        return total - 20
+    return total
+
+print(receipt(280))
+print(receipt(300))

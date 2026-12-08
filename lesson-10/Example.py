@@ -1,2 +1,2 @@
-money = 80
-print(money >= 80)
+money = int(input())
+print(money >= 100)

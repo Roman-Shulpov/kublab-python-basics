@@ -1,4 +1,4 @@
-cost = 600
+cost = int(input())
 if cost >= 1000:
     print("Бесплатно")
 elif cost >= 500:
