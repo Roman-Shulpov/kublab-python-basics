@@ -12,14 +12,15 @@ TASK = 55
 PUBLIC_CASES = [["2\n100\n1\n200\n2","450"],["0","0"]]
 SOURCE = Path(__file__).resolve().with_name("main.py")
 URL = "https://kubteam.ru/KubLab/api/python/check/" + str(TASK)
-COLOR = not os.environ.get("NO_COLOR") and (sys.stdout.isatty() or os.environ.get("PYCHARM_HOSTED") == "1")
+COLOR = "NO_COLOR" not in os.environ and (sys.stdout.isatty() or os.environ.get("PYCHARM_HOSTED") == "1")
 
 def say(message, color="0"):
     print(("\033[" + color + "m" + message + "\033[0m") if COLOR else message, flush=True)
 
 def check():
-    say("KubLab  /  Практика Python", "1;36")
+    say("KubLab | Python | Задание " + str(TASK), "1;36")
     print("─" * 44, flush=True)
+    say("01  Локальная проверка", "1;36")
     try:
         source = SOURCE.read_bytes()
     except OSError:
@@ -58,8 +59,10 @@ def check():
             print("Ожидалось:", expected or "(пусто)")
             print("Получено:", result.stdout.strip() or "(пусто)")
             return 1
-        say("  Пройден", "32")
-    say("Открытые тесты пройдены. Проверяем на сервере…", "36")
+        say("  OK · Тест пройден", "32")
+    print("─" * 44, flush=True)
+    say("02  Серверная проверка", "1;36")
+    say("Открытые тесты пройдены.", "32")
     print("Дождись окончания проверки. Код появится автоматически.", flush=True)
     request = Request(URL, data=source, headers={"Content-Type": "text/plain; charset=utf-8"}, method="POST")
     try:
@@ -68,9 +71,10 @@ def check():
         if not re.fullmatch(r"[A-F0-9]{4}(?:-[A-F0-9]{4}){2}", code):
             say("Сервер вернул неожиданный ответ. Код не выдан.", "31")
             return 1
-        say("100%  Все проверки пройдены", "1;32")
+        say("03  Результат · 100%", "1;32")
         print("─" * 44)
         say("КОД ЗАЧЁТА: " + code, "1;32")
+        print("─" * 44, flush=True)
         print("Вставь код в поле зачёта этого урока.")
         return 0
     except HTTPError as error:
