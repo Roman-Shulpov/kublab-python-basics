@@ -10,3 +10,4 @@ jobs:
           python-version: '3.12'
       - run: python -m compileall -q .
       - run: python -c "from pathlib import Path; tasks=list(Path('.').glob('module-*/lesson-*')); assert len(tasks)==55; assert all(all((p/f).is_file() for f in ('README.md','main.py','Example.py','TaskTests.py')) for p in tasks)"
+      - run: python tests/check_console.py
