@@ -1,4 +1,4 @@
-total = 0
-for i in range(3):
-    total += 100
-print(total)
+import json
+response = '{"items": [{"name": "tea", "price": 80}]}'
+data = json.loads(response)
+print(data['items'][0]['name'])

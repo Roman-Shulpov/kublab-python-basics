@@ -1,4 +1,5 @@
-def double_price(price):
-    return price * 2
+def triple_price(price):
+    return price * 3
 
-print(double_price(40))
+print(triple_price(15))
+print(triple_price(25))

@@ -1,47 +1,84 @@
-# Python с нуля · KubLab
+# KubLab · Python с нуля
 
-[Открыть курс](https://kubteam.ru/KubLab/course/python-basics) · [Подготовка к обучению](https://kubteam.ru/KubLab/course/python-basics/setup)
+Установи Python 3 с https://www.python.org/downloads/. В PyCharm выбери Clone Repository и укажи https://github.com/Roman-Shulpov/kublab-python-basics.git. В таблице ниже открой README своего урока. Запускай Example.py для знакомства с темой и TaskTests.py после сохранения решения в main.py.
 
-## 1. Подготовь проект
+## Модуль 1
+- [Введение](module-01/lesson-01/README.md)
+- [Структура курса](module-01/lesson-56/README.md)
+- [Сообщество](module-01/lesson-57/README.md)
+- [Установка Python](module-01/lesson-02/README.md)
+- [Первая программа Hello World](module-01/lesson-03/README.md)
+- [Как читать файл](module-01/lesson-04/README.md)
 
-1. Установи PyCharm, Python 3.12 и Git.
-2. В стартовом окне IDE нажми **Clone Repository** и вставь адрес:
+## Модуль 2
+- [Переменные](module-02/lesson-05/README.md)
+- [Функции](module-07/lesson-19/README.md)
+- [Аргументы функций](module-07/lesson-31/README.md)
+- [Возврат нескольких значений](module-07/lesson-32/README.md)
+- [Область видимости переменных](module-07/lesson-33/README.md)
+- [Числовые типы данных](module-02/lesson-07/README.md)
+- [Числа и текст](module-02/lesson-06/README.md)
+- [Строковые типы данных](module-02/lesson-21/README.md)
+- [Собираем строку](module-03/lesson-08/README.md)
+- [Ввод имени через input](module-02/lesson-09/README.md)
+- [Методы строк](module-03/lesson-22/README.md)
+- [Срезы строк](module-03/lesson-23/README.md)
+- [Разбиение и соединение строк](module-04/lesson-24/README.md)
+- [Логический тип данных](module-04/lesson-10/README.md)
+- [Два условия сразу](module-04/lesson-11/README.md)
+- [Условная конструкция. Оператор if](module-04/lesson-12/README.md)
+- [Меню через elif](module-04/lesson-13/README.md)
+- [Итерации и циклы](module-05/lesson-16/README.md)
+- [Цикл while](module-05/lesson-14/README.md)
+- [Итог в цикле](module-05/lesson-15/README.md)
+- [Пропуск и остановка](module-05/lesson-17/README.md)
+- [Списки](module-06/lesson-18/README.md)
+- [Списки: добавление и удаление](module-05/lesson-25/README.md)
+- [Срезы и копирование списков](module-06/lesson-26/README.md)
+- [Сортировка и перебор списков](module-06/lesson-27/README.md)
+- [Генераторы списков](module-09/lesson-42/README.md)
+- [Итераторы и генераторы](module-09/lesson-44/README.md)
+- [Кортежи](module-06/lesson-28/README.md)
+- [Множества](module-06/lesson-29/README.md)
+- [Словари](module-06/lesson-30/README.md)
+- [Генераторы словарей и множеств](module-09/lesson-43/README.md)
+- [Проект «Чек кофейни»](module-07/lesson-20/README.md)
 
-   ```text
-   https://github.com/Roman-Shulpov/kublab-python-basics.git
-   ```
+## Модуль 3
+- [Встроенные библиотеки](module-07/lesson-34/README.md)
+- [Регулярные выражения](module-09/lesson-41/README.md)
+- [Сторонние библиотеки и pip](module-08/lesson-35/README.md)
+- [Модули в Python](module-03/lesson-58/README.md)
+- [Текстовые файлы](module-08/lesson-36/README.md)
+- [Работа со структурированными файлами (JSON, CSV)](module-08/lesson-37/README.md)
+- [Классы и объекты](module-09/lesson-45/README.md)
+- [Атрибуты и методы](module-10/lesson-46/README.md)
+- [Наследование](module-01/lesson-48/README.md)
+- [Инкапсуляция](module-04/lesson-47/README.md)
+- [Полиморфизм](module-02/lesson-49/README.md)
+- [Композиция объектов](module-03/lesson-50/README.md)
+- [Лямбда-функции](module-03/lesson-59/README.md)
+- [Обработка исключений](module-08/lesson-38/README.md)
+- [Декораторы](module-03/lesson-60/README.md)
+- [Работа с датой и временем](module-08/lesson-39/README.md)
+- [Интервалы времени](module-08/lesson-40/README.md)
+- [Аннотации типов](module-03/lesson-61/README.md)
 
-3. В Settings → Python → Interpreter выбери Python 3.12 или окружение на его основе.
-4. Открывай этот проект для всех модулей. Перед обновлением сохраняй свои решения.
+## Модуль 4
+- [SQLite в Python](module-04/lesson-62/README.md)
+- [SQLAlchemy Core](module-04/lesson-63/README.md)
+- [SQLAlchemy ORM](module-04/lesson-64/README.md)
+- [Основы pytest](module-04/lesson-65/README.md)
+- [Фикстуры и параметризация pytest](module-04/lesson-66/README.md)
+- [Мокирование и заглушки](module-04/lesson-67/README.md)
+- [Модуль unittest](module-04/lesson-68/README.md)
+- [Покрытие и CI](module-04/lesson-69/README.md)
+- [Потоки и процессы](module-04/lesson-70/README.md)
+- [Асинхронное программирование](module-04/lesson-71/README.md)
+- [Продвинутое асинхронное программирование](module-04/lesson-72/README.md)
+- [HTTP: запросы и ответы](module-04/lesson-51/README.md)
+- [API и обработка JSON](module-05/lesson-52/README.md)
+- [Проект: учёт товаров](module-06/lesson-53/README.md)
+- [Проект: анализ расходов](module-08/lesson-54/README.md)
+- [Итоговый проект: система заказов](module-09/lesson-55/README.md)
 
-## 2. Выполни урок
-
-| Файл | Назначение |
-| --- | --- |
-| `README.md` | Условие и ожидаемый результат |
-| `Example.py` | Готовый пример из теории |
-| `main.py` | Твоё самостоятельное решение |
-| `TaskTests.py` | Открытые тесты и проверка на сервере |
-
-В Python все четыре файла находятся непосредственно в папке урока. Пример и решение могут использовать разные исходные данные. Не копируй ожидаемый вывод вместо решения задачи.
-
-## 3. Получи зачёт
-
-- Сохрани решение и запусти `TaskTests.py` через контекстное меню IDE.
-- Если тест не пройден, сравни ввод, ожидаемый и фактический результат. Исправь решение, не тест.
-- После успешной серверной проверки скопируй код зачёта и вставь его в соответствующий урок на сайте.
-
-Для серверной проверки нужен интернет. Если консоль не отображает цвета корректно, можно задать переменную среды `NO_COLOR=1` в конфигурации запуска.
-
-## Программа курса
-
-1. [Знакомство с Python](module-01/README.md)
-2. [Переменные и типы данных](module-02/README.md)
-3. [Работа со строками](module-03/README.md)
-4. [Условные операторы](module-04/README.md)
-5. [Циклы](module-05/README.md)
-6. [Коллекции данных](module-06/README.md)
-7. [Функции](module-07/README.md)
-8. [Файлы, модули и ошибки](module-08/README.md)
-9. [ООП](module-09/README.md)
-10. [Итоговый проект](module-10/README.md)

@@ -1,8 +1,4 @@
-count = 3
+count = 2
 weight = 1.5
-order = "007"
-ready = True
-print(count)
-print(weight)
-print(order)
-print(ready)
+label = "02"
+print(label)  # ноль сохраняется

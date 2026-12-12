@@ -1,3 +1,4 @@
-for row in range(1, 3):
-    for slot in range(1, 4):
-        print(f"{row}-{slot}")
+items = [1, 2]
+items.append(3)
+print(items.pop())  # удаляем последний
+print(items)

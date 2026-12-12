@@ -1,2 +1,2 @@
 money = int(input())
-print(money >= 100)
+print(money >= 80)

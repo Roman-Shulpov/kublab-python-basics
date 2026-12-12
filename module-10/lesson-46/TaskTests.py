@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 TASK = 46
-PUBLIC_CASES = [["3\nRPG\n100\npaid\nRPG\n250\npaid\nKUB\n300\nnew","3\n350\n1"],["0","0\n0\n0"]]
+PUBLIC_CASES = [["1 2 3","6"]]
 SOURCE = Path(__file__).resolve().with_name("main.py")
 URL = "https://kubteam.ru/KubLab/api/python/check/" + str(TASK)
 COLOR = "NO_COLOR" not in os.environ and (sys.stdout.isatty() or os.environ.get("PYCHARM_HOSTED") == "1")

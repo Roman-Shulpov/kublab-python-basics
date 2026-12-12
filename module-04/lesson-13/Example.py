@@ -1,7 +1,7 @@
-choice = int(input())
+choice = 2
 if choice == 1:
-    print("Каталог")
+    print("Чай")
 elif choice == 2:
-    print("Заказы")
+    print("Кофе")
 else:
     print("Нет пункта")

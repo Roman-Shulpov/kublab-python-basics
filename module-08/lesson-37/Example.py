@@ -1,4 +1,5 @@
-with open('note.txt', 'w', encoding='utf-8') as file:
-    file.write('КУБ\n')
-with open('note.txt', 'r', encoding='utf-8') as file:
-    print(file.read().strip())
+import json
+from io import StringIO
+import csv
+print(json.loads('{"count": 3}')['count'])
+print(next(csv.reader(StringIO('a,"b,c"'))))

@@ -1,6 +1,3 @@
-prices = [120, 80, 250]
-total = 0
-for price in prices:
-    if price >= 100:
-        total += price
-print(total)
+values = [3, 1, 2]
+for i, value in enumerate(sorted(values)):
+    print(i, value)

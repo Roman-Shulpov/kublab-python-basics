@@ -1,4 +1,3 @@
-name = "  ARCADE  "
-clean = name.strip().lower()
-print(clean)
-print(clean.replace("a", "@"))
+text = 'Python'
+print(text[:3])
+print(text[::-1])  # обратный порядок

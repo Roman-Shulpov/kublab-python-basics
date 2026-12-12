@@ -1,7 +1,3 @@
-class Product:
-    def __init__(self, name, price):
-        self.name = name
-        self.price = price
-
-item = Product("Щит", 500)
-print(f"{item.name}: {item.price}")
+words = ['tea', 'water', 'tea']
+lengths = {word: len(word) for word in words}
+print(lengths['water'])

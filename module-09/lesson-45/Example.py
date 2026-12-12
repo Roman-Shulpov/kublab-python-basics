@@ -1,10 +1,7 @@
-class Pickup:
-    def cost(self):
-        return 0
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
 
-class Delivery:
-    def cost(self):
-        return 200
-
-for method in [Pickup(), Delivery()]:
-    print(method.cost())
+item = Product('tea', 80)
+print(item.name, item.price)
