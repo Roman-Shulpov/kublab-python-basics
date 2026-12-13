@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
 TASK = 39
-PUBLIC_CASES = [["Щит\n500","Щит\n500"],["RPG\n0","RPG\n0"]]
+PUBLIC_CASES = [["2024-02-28\n2024-03-01","2"]]
 SOURCE = Path(__file__).resolve().with_name("main.py")
 URL = "https://kubteam.ru/KubLab/api/python/check/" + str(TASK)
 COLOR = "NO_COLOR" not in os.environ and (sys.stdout.isatty() or os.environ.get("PYCHARM_HOSTED") == "1")

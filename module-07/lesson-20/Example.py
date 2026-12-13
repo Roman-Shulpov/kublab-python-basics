@@ -1,7 +1,5 @@
-def receipt(total):
-    if total >= 300:
-        return total - 20
-    return total
-
-print(receipt(280))
-print(receipt(300))
+prices = [120, 180, 200]
+total = 0
+for price in prices:
+    total += price
+print(total)  # сумма до скидки

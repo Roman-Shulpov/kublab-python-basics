@@ -1,5 +1,5 @@
-def cost(price, count):
+def total(price, count=1):
     return price * count
 
-print(cost(150, 3))
-print(cost(count=2, price=100))
+print(total(50))
+print(total(count=3, price=50))

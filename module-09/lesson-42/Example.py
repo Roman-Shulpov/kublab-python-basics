@@ -1,8 +1,2 @@
-class Order:
-    def pay(self):
-        self.status = "paid"
-
-order = Order()
-order.status = "new"
-order.pay()
-print(order.status)
+numbers = [-2, 1, 3, 4]
+print([n * n for n in numbers if n > 0])

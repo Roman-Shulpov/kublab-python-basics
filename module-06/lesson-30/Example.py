@@ -1,4 +1,3 @@
-today = {"Анна", "Лев", "Анна"}
-yesterday = {"Лев", "Ира"}
-print(len(today))
-print(len(today & yesterday))
+stock = {'tea': 3}
+stock['coffee'] = 5
+print(stock.get('water', 0))  # ключ отсутствует

@@ -1,4 +1,3 @@
-size = (20, 30)
-width, height = size
-print(width * height)
-print(size[1])
+point = (3, 4)
+x, y = point  # распаковка
+print(x + y)

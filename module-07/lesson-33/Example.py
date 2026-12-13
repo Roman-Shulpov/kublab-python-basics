@@ -1,7 +1,7 @@
-price = 100
-def add_fee(price):
-    price = price + 20
-    return price
+rate = 2
 
-print(add_fee(price))
-print(price)
+def calculate(value):
+    rate = 3  # локальное имя
+    return value * rate
+
+print(calculate(4), rate)

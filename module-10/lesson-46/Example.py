@@ -1,7 +1,10 @@
-# Пример отдельной части, не решение проекта
-class Order:
-    def __init__(self, price):
-        self.price = price
+class Counter:
+    def __init__(self):
+        self.value = 0
 
-order = Order(500)
-print(order.price)
+    def add(self, amount):
+        self.value += amount
+
+counter = Counter()
+counter.add(3)
+print(counter.value)

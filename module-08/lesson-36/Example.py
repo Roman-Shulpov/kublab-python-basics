@@ -1,6 +1,4 @@
-try:
-    count = int(input())
-except ValueError:
-    print("Не число")
-else:
-    print(count * 2)
+from io import StringIO
+with StringIO('чай\nкофе\n') as file:
+    for line in file:
+        print(line.strip())

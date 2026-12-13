@@ -1,5 +1,5 @@
-def discount(price):
-    return price - 20
+def bounds(a, b):
+    return min(a, b), max(a, b)
 
-new_price = discount(150)
-print(new_price * 2)
+low, high = bounds(7, 2)
+print(low, high)

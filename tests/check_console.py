@@ -9,7 +9,7 @@ from unittest.mock import MagicMock, patch
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKERS = sorted(ROOT.glob("module-*/lesson-*/TaskTests.py"))
-assert len(CHECKERS) == 55
+assert sorted(int(path.parent.name.split("-")[1]) for path in CHECKERS) == list(range(1, 73))
 
 for index, path in enumerate(CHECKERS):
     spec = importlib.util.spec_from_file_location(f"kublab_checker_{index}", path)

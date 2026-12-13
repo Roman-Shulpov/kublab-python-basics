@@ -1,4 +1,6 @@
+n = 1
 total = 0
-for n in range(1, 4):
+while n <= 3:
     total += n
+    n += 1
 print(total)

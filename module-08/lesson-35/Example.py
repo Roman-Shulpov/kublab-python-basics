@@ -1,3 +1,2 @@
-import math
-print(math.sqrt(81))
-print(math.ceil(2.1))
+from collections import Counter
+print(Counter('banana')['a'])  # частота символа
